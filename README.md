@@ -16,4 +16,8 @@ Criei um mini blog que exibe posts e comentários em português, mostrando na pr
 - Dados em português (posts e comentários)  
 - Código simples e organizado, ideal para estudo  
 
+🖼️​ Imagens
+
+<img width="1536" height="2240" alt="127 0 0 1_5500_index html(iPad Mini)" src="https://github.com/user-attachments/assets/8a52b872-80d2-4643-b1cf-ab0b44343ce9" />
+
 
